@@ -1,2 +1,2 @@
-# eft-ost
-Escape from Tarkov OST by Geneburn (mp3).
+# norvinsk-ost
+塔科夫OST by 新闻三要素之一 (mp3).
